@@ -15,5 +15,7 @@ file content: <br />
 
 as described in: https://github.com/plataformatec/devise/wiki/How-To:-Add-sign_in,-sign_out,-and-sign_up-links-to-your-layout-template
 
-* add to views/layout/application.html.erb
+* add to the file: views/layout/application.html.erb
+the following content:
+
    <%= render :partial => 'devise/menu/login_items' %>
