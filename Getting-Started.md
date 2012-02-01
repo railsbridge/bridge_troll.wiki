@@ -1,16 +1,16 @@
-* **Getting Started**
+* **Getting Started**<br/>
+<br/>
+(command line)<br/>
+* Go into the directory where you want to copy the directory to. Use: `cd directoryname` <br/>
+* Click `ls` to see what's inside a directory<br/>
+* Copy the directory: `git clone` https://github.com/ultrasaurus/bridgetroll.git<br/>
+* `bundle install`<br/>
+* Turn on the server: `rails s`<br/>
+<br/>
+<br/>
+(browser) <br/>
+* http://localhost:3000/<br/>
+<br/>
 
-(command line)
-* Go into the directory where you want to copy the directory to. Use: `cd directoryname`
-* Click `ls` to see what's inside a directory
-* Copy the directory: `git clone` https://github.com/ultrasaurus/bridgetroll.git
-* `bundle install`
-* Turn on the server: `rails s`
-
-
-(browser) 
-* http://localhost:3000/
-
-
-Routes
+Routes<br/>
 * `rake routes` shows you all the functionality in the application. But it isn't linked to yet.
