@@ -5,6 +5,7 @@
 * Click `ls` to see what's inside a directory<br/>
 * Copy the directory: `git clone` https://github.com/ultrasaurus/bridgetroll.git<br/>
 * `bundle install`<br/>
+* `rake db:migrate`<br/>
 * Turn on the server: `rails s`<br/>
 <br/>
 <br/>
