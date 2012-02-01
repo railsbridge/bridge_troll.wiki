@@ -2,7 +2,7 @@
 file name:
 # views/devise/menu/_login_items.html.erb
 
-file content:
+file content: <br />
  <% if user_signed_in? %>
    <li>
    <%= link_to('Logout', destroy_user_session_path, :method => :delete) %>        
