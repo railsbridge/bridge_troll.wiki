@@ -1,5 +1,21 @@
 1. Run a test `rake spec`
 
+spec/requests/user_spec.rb
+
+describe "existing user", :js => true do
+
+  it "should see sign in link on the home page" do
+    visit '/'
+    page.should have_link("Sign In")
+  end
+
+  it "should see be able to sign in from the home page" do
+    visit '/'
+    click_link("Sign In")
+    current_path.should == new_user_session_path
+  end
+
+
 2. * create a new directory "menu" under "views/devise/menu/"
 * create a new file, call it: "views/devise/menu/_login_items.html.erb" 
 
