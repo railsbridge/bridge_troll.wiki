@@ -1,6 +1,4 @@
-* create file, call it: "views/devise/menu/_login_items.html.erb" 
-file name:
-# views/devise/menu/_login_items.html.erb
+* create a new file, call it: "views/devise/menu/_login_items.html.erb" 
 
 file content: <br />
  <% if user_signed_in? %>
