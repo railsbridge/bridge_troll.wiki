@@ -1,3 +1,4 @@
+* create a new directory "menu" under "views/devise/menu/"
 * create a new file, call it: "views/devise/menu/_login_items.html.erb" 
 
 file content: <br />
