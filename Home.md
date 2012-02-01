@@ -11,3 +11,7 @@ ModCloth http://www.modcloth.com
 January 31, 2012
 
 http://www.meetup.com/Women-Who-Code-SF/events/48833752/
+
+* **Getting Started** Go into the directory where you want to copy the directory to. Use: `cd directoryname`
+* Click `ls` to see what's inside a directory
+* Copy the directory: 'git clone https://github.com/ultrasaurus/bridgetroll.git'
