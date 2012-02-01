@@ -10,3 +10,7 @@
 
 (browser) 
 * http://localhost:3000/
+
+
+Routes
+* `rake routes` shows you all the functionality in the application. But it isn't linked to yet.
