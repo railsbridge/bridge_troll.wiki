@@ -5,4 +5,6 @@ Welcome to the bridgetroll wiki!
 
 <hr>
 
-* Meeting at Modcloth January 31, 2012
+Minutes
+
+*  [January 31, 2012 : Modcloth Meetup](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting-at-Modcloth---January-31,-2012)
