@@ -5,6 +5,10 @@ Welcome to the bridgetroll wiki!
 
 <hr>
 
+See ![Pages](https://github.com/ultrasaurus/bridgetroll/wiki/_pages) for a listing of all the pages.;
+
+<hr>
+
 **Minutes**
 
 * [Upcoming - February 7, 2012 at Blazing Cloud](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting---February-7,-2012---Ruby-Tuesdays-Study-Group-at-Blazing-Cloud)
