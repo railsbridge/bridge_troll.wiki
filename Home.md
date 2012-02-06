@@ -5,6 +5,7 @@ Welcome to the bridgetroll wiki!
 
 <hr>
 
-Minutes
+**Minutes**
+
 * [Upcoming - February 7, 2012 at Blazing Cloud](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting---February-7,-2012---Ruby-Tuesdays-Study-Group-at-Blazing-Cloud)
 *  [January 31, 2012 : Modcloth Meetup](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting-at-Modcloth---January-31,-2012)
