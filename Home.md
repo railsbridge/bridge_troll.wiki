@@ -4,3 +4,5 @@ Welcome to the bridgetroll wiki!
 * **Women Who Code SF** http://www.meetup.com/Women-Who-Code-SF/
 
 <hr>
+
+* Meeting at Modcloth January 31, 2012
