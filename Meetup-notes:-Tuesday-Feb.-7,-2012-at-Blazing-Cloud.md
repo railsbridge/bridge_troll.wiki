@@ -141,3 +141,6 @@ Test it out. Try making a new book, and you get: ''''Unknown action. The action 
 Now let's try saving our book again. Back at localhost:3000/books/new ... make a new book, then it should redirect you back to the index page and you'll see the new book! 
 
 What's respond_to? It's the response to the post request. You can have different types of format like json and xml. Here, we have an html page, so we want the html to be rendered. 
+
+Q: What's the best way to see the names of all the methods we need? 
+A: api.rubyonrails.org -- Rails API documentation. 
