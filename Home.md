@@ -20,7 +20,7 @@ Go to:
 http://www.bit.ly/railsbridge-install
 
 http://curriculum.railsbridge.com
-
+Useful Commands
 
 <hr>
 
