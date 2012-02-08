@@ -20,7 +20,8 @@ Go to:
 http://www.bit.ly/railsbridge-install
 
 http://curriculum.railsbridge.com
-Useful Commands
+
+[Useful Commands](https://github.com/ultrasaurus/bridgetroll/wiki/Useful-Commands) 
 
 <hr>
 
