@@ -99,3 +99,15 @@ Now, we'll create app/views/books/new.html.erb
     <%= form_for(@book) do |f| %>
 
     <% end %>
+
+Now go to book/new and we hit the page. But our form is empty right now. So we'll add fields to our form!
+
+In app/views/books/new.html.erb:
+    <h1>New Book</h1>
+    <%= form_for(@book) do |f| %>
+      <%= f.label :title %> <br />
+      <%= f.text_field :title %>
+      <br />
+      <%= f.label :author %> <br />
+      <%= f.text_field :author %>
+    <% end %>
