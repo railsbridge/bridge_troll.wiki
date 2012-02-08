@@ -143,4 +143,5 @@ Now let's try saving our book again. Back at localhost:3000/books/new ... make a
 What's respond_to? It's the response to the post request. You can have different types of format like json and xml. Here, we have an html page, so we want the html to be rendered. 
 
 Q: What's the best way to see the names of all the methods we need? 
-A: api.rubyonrails.org -- Rails API documentation. 
+A1: api.rubyonrails.org -- Rails API documentation. 
+A2: or, if you know the method name, you can check in the console: `ri `(method name)
