@@ -8,11 +8,11 @@ View: how the model is presented.
 
 Controller: facilitates interaction between model and view.
 
-$ rails new book_project
+    $ rails new book_project
 Creates a new app in a folder with the name book_project.
 
-$ cd book_project
-$ bundle install
+    $ cd book_project
+    $ bundle install
 
 $ rails generate model Book title:string author:string
 
@@ -41,5 +41,42 @@ end
 
 Just adding the ''''resources :books'''' line creates all these routes! Type 
 $ rake routes
-again and see all your new book routes. 
+again and see all your new book routes. What ''''resources :books'''' does is define these new routes: 
+GET /books/index.html
+GET /books/edit.html
+GET /books/new.html
 
+DELETE /books
+PUT
+POST 
+
+However, this is not the IMPLEMENTATION. If we go to localhost:3000/books, it says "template is missing" instead of route doesn't exist. (In production, it'll be a 404).
+
+There's a pattern that's implemented: there's a whole set of five different URLs that are the standard REST URLs. So Rails has codified that, becuase it's convenient if everyone uses the same patterns. So you just have to know: new, edit, and so on. 
+Q: how does it know? 
+A: books is an arbitrary word, that is, by convention, the pluralized name of your model. You COULD name your controller foobar, but if you do name it the pluralized name of your model (like books), it'll look for a model named the singular version (like book). 
+
+Now go into app/views/ folder. Create a new folder called books to hold the book views. In app/views/books, create a new file named index.html.erb and put this in it: 
+
+<h1>Books</h1>
+
+Now go back to localhost:3000/books and you'll see that it picks up our new view (yay!) and renders whatever it finds, which for now is just a title that says "Books" =) But waht we really want is a page that displays all our books. So now we'll modify our controller so that it knows to send it a list of books. Go to /app/view
+
+<h1>Books</h1>
+<table>
+  <tr>
+    <th>Author</th>
+    <th>Title</th>
+  </tr>
+  <% @books.each do |book| %>
+  <tr>
+    <td><%= book.title %></td>
+    <td><%= book.author%></td>
+  </tr>
+  <% end %>
+</table>
+
+
+
+
+Everything inside of <% and %> is ruby code, embedded in our html! @books is our list of books. For each object in that list, display the author and title. 
