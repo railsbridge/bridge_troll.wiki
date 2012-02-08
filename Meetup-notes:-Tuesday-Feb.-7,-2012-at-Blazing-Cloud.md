@@ -115,7 +115,7 @@ In app/views/books/new.html.erb:
     <% end %>
 
 
-Test it out. Try making a new book, and you get: ''''Unknown action. The action 'create' could not be found for BooksController''''! You can see it in the server log, too. So now, we'll go and make the create method. 
+Test it out. Try making a new book, and you get: ''''Unknown action. The action 'create' could not be found for BooksController''''! You can see it in the server log, too. So now, we'll go and make the create method in app/controllers/books_controller.rb
 
    class BooksController < ApplicationController 
       def index
@@ -138,4 +138,6 @@ Test it out. Try making a new book, and you get: ''''Unknown action. The action 
       end
     end
 
-Now let's try saving our book again. Back at localhost:3000/books/new
+Now let's try saving our book again. Back at localhost:3000/books/new ... make a new book, then it should redirect you back to the index page and you'll see the new book! 
+
+What's respond_to? It's the response to the post request. You can have different types of format like json and xml. Here, we have an html page, so we want the html to be rendered. 
