@@ -60,23 +60,42 @@ Now go into app/views/ folder. Create a new folder called books to hold the book
 
 <h1>Books</h1>
 
-Now go back to localhost:3000/books and you'll see that it picks up our new view (yay!) and renders whatever it finds, which for now is just a title that says "Books" =) But waht we really want is a page that displays all our books. So now we'll modify our controller so that it knows to send it a list of books. Go to /app/view
+Now go back to localhost:3000/books and you'll see that it picks up our new view (yay!) and renders whatever it finds, which for now is just a title that says "Books" =) But waht we really want is a page that displays all our books. So now we'll modify our controller so that it knows to send it a list of books. Go to /app/views/books/index.html.erb and make it look like this:
 
-<h1>Books</h1>
-<table>
-  <tr>
-    <th>Author</th>
-    <th>Title</th>
-  </tr>
-  <% @books.each do |book| %>
-  <tr>
-    <td><%= book.title %></td>
-    <td><%= book.author%></td>
-  </tr>
-  <% end %>
-</table>
-
-
-
+    <h1>Books</h1>
+    <table>
+      <tr>
+        <th>Author</th>
+        <th>Title</th>
+      </tr>
+      <% @books.each do |book| %>
+      <tr>
+        <td><%= book.title %></td>
+        <td><%= book.author%></td>
+      </tr>
+      <% end %>
+    </table>
 
 Everything inside of <% and %> is ruby code, embedded in our html! @books is our list of books. For each object in that list, display the author and title. 
+
+    $ rails console
+    > book = Book.new(:author => "Steinbeck", :title => "Grapes of Wrath")
+    > book.save
+
+Now go back and refresh and it shows up. 
+    
+   class BooksController < ApplicationController 
+      def index
+        @books = Book.all
+      end
+      
+      def new
+        @book = Book.new
+      end
+    end
+
+Now, we'll create app/views/books/new.html.erb
+    <h1>New Book</h1>
+    <%= form_for(@book) do |f| %>
+
+    <% end %>
