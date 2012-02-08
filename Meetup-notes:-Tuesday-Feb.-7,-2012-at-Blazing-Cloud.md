@@ -110,4 +110,32 @@ In app/views/books/new.html.erb:
       <br />
       <%= f.label :author %> <br />
       <%= f.text_field :author %>
+
+      <%= f.submit %>
     <% end %>
+
+
+Test it out. Try making a new book, and you get: ''''Unknown action. The action 'create' could not be found for BooksController''''! You can see it in the server log, too. So now, we'll go and make the create method. 
+
+   class BooksController < ApplicationController 
+      def index
+        @books = Book.all
+      end
+      
+      def new
+        @book = Book.new
+      end
+
+      def create
+        @book = Book.new(params[:book])
+        respond_to do |format|
+          if(@book.save)
+            format.html {redirect_to :action=>'index'}
+          else
+            format.html {render :action=>'new'}
+          end
+        end
+      end
+    end
+
+Now let's try saving our book again. Back at localhost:3000/books/new
