@@ -1,29 +1,32 @@
+# TDD presentation, add volunteer can sign up for event
 
-TDD
-Why is testing so important? 
+## TDD
+
+### Why is testing so important? 
+
 1. Ruby is dynamically typed: you don't have any guarantees on the class or structure of any object.
 2. Ruby is interpreted: calls and references are resolved at runtime (if i'm trying to send a method to a class, I won't know if that'll work or not til runtime). Learned about TDD in Java but didn't use it, because if I got my program to compile in Java, that was 90% of testing already, so you could get away without TDD in Java. 
 3. Ruby is mutable: (almost) any class or library can be modified, even at runtime. "This is kind of a scary environment, so it's importatnt to be able to have tests so that your code is able to run" 
 
-Benefits of writing automated tests
-- Tests codify and describe expected behavior. "How many of you have read someone else's code and had no idea what was happening?" "A: I look at my OWN code and don't know what's going on sometimes" lol. 
-- Test suites can be run repeatedly to detect code regressions ("if I write a piece of code here which introduces a bug somewhere else, you can detect that problem 
-- You can refactor code with tests with ease of mind. "I've been on projects where there's crazy code, but no one changes because you think if it aint broke, don't fix it. So you leave messy code in there"
+### Benefits of writing automated tests
+* Tests codify and describe expected behavior. "How many of you have read someone else's code and had no idea what was happening?" "A: I look at my OWN code and don't know what's going on sometimes" lol. 
+* Test suites can be run repeatedly to detect code regressions ("if I write a piece of code here which introduces a bug somewhere else, you can detect that problem 
+* You can refactor code with tests with ease of mind. "I've been on projects where there's crazy code, but no one changes because you think if it aint broke, don't fix it. So you leave messy code in there"
 
-Test suites in Rails 
+### Test suites in Rails 
 You have the whole model view controller thing, so start from the bottom with your model. 
-- Unit Tests: models and library classes: anything that's an isolated chunk of functionality
-- Functional Tests: what you use for testing controllers, focus on dispatching and stuff like that. 
-- View Tests: HTML rendered templates: is what you're rendering what was expected 
+* Unit Tests: models and library classes: anything that's an isolated chunk of functionality
+* Functional Tests: what you use for testing controllers, focus on dispatching and stuff like that. 
+* View Tests: HTML rendered templates: is what you're rendering what was expected 
 An interesting story: rails 235 was released; the next day, a new version was released immediately… because there was a horrible bug detected in the view layer. Had they had their view tests written, they'd have caught it. 
-- Helper Tests: helper logic (some peole roll these into the unit tests, but this is another suite you could have)
+* Helper Tests: helper logic (some peole roll these into the unit tests, but this is another suite you could have)
 The above are all specific parts of your code. 
 
-- Integration Tests: Entire stack and external services. There are several ways you could test your entire stack. Test everything together, make sure 
-- UI Tests: 
--- Selenium: browser-based. Great tool for testing the browser because it runs on the browser, so you look at what's being presented in the browser, you can click on things, examine tags in there; if you have ajax behavior, you can test to make sure it's working properly; there are also tests you could do for javascript specifically (jasmine is one example)
--- Webrat
--- Capybara
+* Integration Tests: Entire stack and external services. There are several ways you could test your entire stack. Test everything together, make sure 
+* UI Tests: 
+  * Selenium: browser-based. Great tool for testing the browser because it runs on the browser, so you look at what's being presented in the browser, you can click on things, examine tags in there; if you have ajax behavior, you can test to make sure it's working properly; there are also tests you could do for javascript specifically (jasmine is one example)
+  * Webrat
+  * Capybara
 
 - Business Driven Development (BDD) Tests
 - super test that describes the function of an entire system 
