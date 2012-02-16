@@ -1,4 +1,6 @@
-# TDD presentation, add volunteer can sign up for event
+# 2/15/12 (Wed) at Kabam minutes
+
+We met on Wednesday because Tuesday was Women2.0 PITCH and Valentine's Day. Our feature for the week was #5, "Volunteer can sign up for an event. Volunteer can RSVP no for an event." But first, we had a presentation from our hosting company.
 
 ## TDD presentation by George from Kabam, our host for the evening
 
@@ -61,15 +63,15 @@ We're gonna use rspec for this. I recommend rspec because it has a better syntax
 Look in the project directory. There's a folder called spec where the tests live. In the spec, there's a structure similar to your app directory: controllers, helpers, models; this is where your test suites go. And this would be where your cucumber suite would go too. 
 
 1st thing you do when you're in rspec: tell it what your'e actually going to be working on. Here, i am describing a user. 
-describe User do
+    describe User do
 
 Then you describe your test conditions. 
-it "should have a first name" 
+    it "should have a first name" 
 
 Then you create a user and check. 
 
-This line is called an assertion: user.first_name.should == 'George'
-user.first_name.should is what we're testing, and 'George' is the expectation. 
+This line is called an assertion: ''''user.first_name.should == 'George' ''''
+''''user.first_name.should'''' is what we're testing, and '''''George''''' is the expectation. 
 In rspec you have some extra syntax that's added to Ruby here. "should" is a method that says, "hey I'm going to take user.first_name (the subject we're testing), and it should equal the thing on the other side of the == which is 'George' in this example)
 
 I run the test and it passes. 
