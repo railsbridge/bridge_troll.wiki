@@ -1,6 +1,12 @@
 # 2/15/12 (Wed) at Kabam minutes
 
-We met on Wednesday because Tuesday was Women2.0 PITCH and Valentine's Day. Our feature for the week was #5, "Volunteer can sign up for an event. Volunteer can RSVP no for an event." But first, we had a presentation from our hosting company: [TDD Presentation Notes](https://github.com/ultrasaurus/bridgetroll/wiki/2-15-12-TDD-Presentation-by-George)
+We met on Wednesday because Tuesday was Women2.0 PITCH and Valentine's Day. Our feature for the week was #5, "Volunteer can sign up for an event. Volunteer can RSVP no for an event." But first, we had a presentation from our hosting company. 
+
+## TDD
+
+[TDD Presentation Notes](https://github.com/ultrasaurus/bridgetroll/wiki/2-15-12-TDD-Presentation-by-George)
+
+## Building our feature (we're in week 5)
 
 Then, we walked through how to implement our feature. We talked about how to create a join table, and has many through. Notes for that coming soon. 
 
@@ -41,8 +47,10 @@ Instead of [listing 3.2](http://ruby.railstutorial.org/chapters/following-users?
     has_many :followed_users, through: :relationships, source: :followed
 
 ours will say in app/models/user.rb:
+
     has_many :events, through: :volunteer_rsvps
 
 And instead of reverse relationships, we're going to say in app/models/events.rb:
+
     has_many :users, through: :volunteer_rsvps
 
