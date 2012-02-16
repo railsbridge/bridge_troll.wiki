@@ -60,123 +60,145 @@ If you have an existing program and there's a bug that you need to fix, the firs
 
 We're gonna use rspec for this. I recommend rspec because it has a better syntax in general for describing tests, and there are a few advantages of rspec over testunit (testunit is the default). There are many many testing frameworks, but rspec and testunit are the most common. 
 
+We started with a user model already created and migrated. It has fields for first and last name.
+
 Look in the project directory. There's a folder called spec where the tests live. In the spec, there's a structure similar to your app directory: controllers, helpers, models; this is where your test suites go. And this would be where your cucumber suite would go too. 
 
-1st thing you do when you're in rspec: tell it what your'e actually going to be working on. Here, i am describing a user. 
+1st thing you do when you're in rspec: tell it what your'e actually going to be working on. Here, i am describing a user: 
+
     describe User do
 
-Then you describe your test conditions. 
+Then you describe your test conditions: 
+
     it "should have a first name" 
 
 Then you create a user and check. 
 
-This line is called an assertion: ''''user.first_name.should == 'George' ''''
+    user = User.create(:name => 'George')
+
+Then you test. The following line is called an assertion: 
+
+    user.first_name.should == 'George' 
+
 ''''user.first_name.should'''' is what we're testing, and '''''George''''' is the expectation. 
-In rspec you have some extra syntax that's added to Ruby here. "should" is a method that says, "hey I'm going to take user.first_name (the subject we're testing), and it should equal the thing on the other side of the == which is 'George' in this example)
+In rspec you have some extra syntax that's added to Ruby here. ''''should'''' is a method that says, "hey I'm going to take ''''user.first_name'''' (the subject we're testing), and it should equal the thing on the other side of the ''''=='''' which is '''''George''''' in this example)
 
-I run the test and it passes. 
+So what you end up with is the following, in app/spec/models/user_spec.rb: 
 
-Let's think about some of the behaviors that I might want. Let's say every user should enter an email address. 
+    describe User do
+      it "should have a first name" do
+        user = User.create(:name => 'George')
+        user.first_name.should == 'George'
 
-it "should require an email address" do 
-  user = User.create
-  user.errors_on(:email).should == ["must be entered"]
-end
+I run the test and it passes! 
 
-user = User.create   ---We're creating a new user and instantiating in the database. 
+Let's think about some of the behaviors that I might want. Let's say every user must enter an email address. In app/specs/models/user_spec.rb:
 
-It failed because we got no errors. 
+    it "should require an email address" do 
+      user = User.create
+      user.errors_on(:email).should == ["must be entered"]
+    end
 
-Now, go to user and add a valitator
+* ''''user = User.create'''': We're creating a new user and instantiating in the database. 
 
-validates_presence_of :email
+Ran the test. It failed because we got no errors (we were expecting an error with the text, "must be entered"). 
 
-We got "can't be blank" as the error message, it's the default one. Okay, go back and change the test to say "can't be blank" and now the test passes =D
+Now, go to user and add a validator! In app/models/user.rb: 
 
-it "should require unique email address" do
-  user_1 = User.create(:email => 'geroge@kabam.com')
-  user_2 = User.create(:email => 'geroge@kabam.com')
-  user_2.errors_on(:email).should == ['must be unique']
-end
+    validates_presence_of :email
+
+Ran test again. We got "can't be blank" as the error message, it's the default one. Okay, go back and change the test to say "can't be blank" and now the test passes =D
+
+Next test: make sure that the user's email address is unique. In app/spec/models/user_spec.rb:
+
+    it "should require unique email address" do
+      user_1 = User.create(:email => 'geroge@kabam.com')
+      user_2 = User.create(:email => 'geroge@kabam.com')
+      user_2.errors_on(:email).should == ['must be unique']
+    end
 
 Create 1 user, the another with same email address. Test failed cuz we got no errors. Let's make this test pass now by adding this line to user.rb
 
-validates_uniqueness_of :email 
+    validates_uniqueness_of :email 
 
-Now test again, and get "has already been taken" which is the default 
+Now test again, and still fail because we get the error message "has already been taken" which is the default. So we'll have it return a different error message instead, like this in user.rb:
 
-validates_uniqueness_of :email, :message => 'must be unique'
+    validates_uniqueness_of :email, :message => 'must be unique'
 
 Now it passes! 
 
-do another one…. let's say there's a method to get the full name, whichi s first and last name. we;ll have one particular test condition that has a full name. but we'll have three different test situations that we might want to test. let's say someone has a first name but no last name; what if they have a last name but no first name; what if they have both; what if they have neither? let's create a context. 
+do another one…. let's say there's a method to get the full name, which is first and last name. We'll have one particular test condition that has a full name. but we'll have three different test situations that we might want to test as well. let's say someone has a first name but no last name; what if they have a last name but no first name; what if they have both; what if they have neither? let's create a context. In app/spec/models/user_spec.rb:
 
-context "full name" do 
-  it "should return first and last names" do 
-    user = User.new(:first_name => 'George' :last_name => 'Feil')
-    user.full_name.should == 'Geroge Feil'
-  end
-
-  it "should return first name if last name is blank" do
-    user = User.new(:first_name => 'Geroge')
-    user.full_name.should == 'George'
-  end
-end
+    context "full name" do 
+      it "should return first and last names" do 
+        user = User.new(:first_name => 'George' :last_name => 'Feil')
+        user.full_name.should == 'Geroge Feil'
+      end
+    
+      it "should return first name if last name is blank" do
+        user = User.new(:first_name => 'Geroge')
+        user.full_name.should == 'George'
+      end
+    end
 
 2nd one: expected 'George' but got 'George ' with a space! 
 
-go into user.rb: 
+To make these pass, go into user.rb: 
 
-def full_name
-  return first_name if last_name.blank?
-  [firstname, lastname].join(' ')
-end
+    def full_name
+      return first_name if last_name.blank?
+      [firstname, lastname].join(' ')
+    end
 
 now what if the first name is blank and we have a last name? 
 
 in user_spec.rb: 
 
-  it "should return last name if first name is blank" do 
-    user = User.new(:last_name => 'Feil')
-    user.full_name.should == 'Feil'
+      it "should return last name if first name is blank" do 
+        user = User.new(:last_name => 'Feil')
+        user.full_name.should == 'Feil'
+      end
 
-def full_name
-  return first_name if last_name.blank?
-  return last_name if first_name.blank?
-  [firstname, lastname].join(' ')
-end
+In user.rb:
+
+    def full_name
+      return first_name if last_name.blank?
+      return last_name if first_name.blank?
+      [firstname, lastname].join(' ')
+    end
 
 Q: is there a particular order those lines of code have to be in? 
-A: it does go through each line sequentially. 
+A: Well, in this case, it doesn't matter because it returns and stops going at the first one that's true. But it does go through each line sequentially. 
 
 Run all the test. 6 examples, all passed. 1 more to worry about. What if there's no name? 
 
-it "should return nothing if there's no first or last name" do
-  user = User.new
-  user.full_name.should be_nil
-end
+    it "should return nothing if there's no first or last name" do
+      user = User.new
+      user.full_name.should be_nil
+    end
+
 Hmm, green already. Is this particular test okay because it's testing an edge case and my code already catches that edge case? If you find yourself in a situation when you're writing a test that's supposed to exploit a bug or correct behavior that you think is not proper, and you get a false green, then the test is defective or I didn't understand what the problem is. 
 
 Now we can refactor! 
 
-def full_name
-  [firstname, lastname].compact.join(' ')
-end
+    def full_name
+      [firstname, lastname].compact.join(' ')
+    end
 
 didn't work because if you call join on anything (even nil), you get a string back, so we got an empty string. 
 
-def fill_name
-  name = [first_name, last_name].compact
-  name.join(' ') if name.any?
-end
+    def fill_name
+      name = [first_name, last_name].compact
+      name.join(' ') if name.any?
+    end
 
 passes! if name is nil, then any will return false. 
-Sarah: when i think about refactoring, it works now, how 
-when i was a java developer, i write a lot of comments, but not as much in ruby. write your ruby so that it's readable. if you find yourself wanting to add a comment in ruby, ask yourself, can i change this so that it's more clear what i'm doing? 
+Sarah: when i think about refactoring, it works now, how can I rewrite it so taht it still works
+George: when i was a java developer, i write a lot of comments, but not as much in ruby. write your ruby so that it's readable. if you find yourself wanting to add a comment in ruby, ask yourself, can i change this so that it's more clear what i'm doing? 
 
 That gives you the gist of how to write tests. Here are a few closing points: 
 
-Testing guidelines: 
+### Testing guidelines: 
 - Test one aspect at a time - if you have a whole bunch of assertions in a single test, the first one that fails will cause the test to break, so you wouldn't know necessarily what's broken. 
 - test in isolation
 - limit the scope of your test
