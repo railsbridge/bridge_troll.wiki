@@ -52,3 +52,16 @@ Ruby Tuesdays Study Group at Blazing Cloud
 1. Other
 
          I am good at ...  
+
+
+**Steps to implement**
+
+1. Add link "Add your skills" to views/events/index.html.erb
+
+2. Decide how you will update skills by adding them to user 
+       - add action(s) to the appropriate controller to add skills to the current_user and to update user in the database
+       - create migration to add skills to Users table
+
+3. Create a form with skills
+
+4. Configure routes
