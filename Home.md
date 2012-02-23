@@ -23,6 +23,8 @@ http://curriculum.railsbridge.com
 
 [Useful Commands](https://github.com/ultrasaurus/bridgetroll/wiki/Useful-Commands) 
 
+#CodeAndCoffeeSF -> Twitter hashtag, meeting every Thursday morning 7-9am at Celtic Coffee: 142 McAllister St
+
 <hr>
 
 **Minutes**
