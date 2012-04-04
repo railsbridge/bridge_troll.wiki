@@ -1,15 +1,19 @@
-Welcome to the bridgetroll wiki!
+# Welcome to the Bridge Troll wiki!
+
+Anyone is welcome to contribute to the app, please check the README for instructions on how to get started.
+
+The Women Who Code Rails Study group has been helping with the application.  If you are in the San Francisco Bay Area and identify as a woman, you may join the group here and come to the Tuesday study group:
 
 * **Google Group** https://groups.google.com/forum/?hl=en#!forum/wwcode-rails
 * **Women Who Code SF** http://www.meetup.com/Women-Who-Code-SF/
 
 <hr>
 
-See [Pages](https://github.com/ultrasaurus/bridgetroll/wiki/_pages) for a listing of all the pages
+See [Pages](https://github.com/railsbridge/bridge_troll/wiki/_pages) for a listing of all the pages
 
 <hr>
 
-NEWBIES
+# Getting Started
 
 Are you a complete newbie? never done Ruby on Rails before?
 
