@@ -5,7 +5,6 @@ Welcome to the bridgetroll wiki!
 
 <hr>
 
-
 See [Pages](https://github.com/ultrasaurus/bridgetroll/wiki/_pages) for a listing of all the pages
 
 <hr>
@@ -16,10 +15,8 @@ Are you a complete newbie? never done Ruby on Rails before?
 
 Go to:
 
-
-http://www.bit.ly/railsbridge-install
-
-http://curriculum.railsbridge.com
+* http://www.bit.ly/railsbridge-install
+* http://curriculum.railsbridge.com
 
 [Useful Commands](https://github.com/ultrasaurus/bridgetroll/wiki/Useful-Commands) 
 
