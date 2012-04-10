@@ -29,10 +29,11 @@ Are you a complete newbie? never done Ruby on Rails before?
 
 Go to:
 
-* http://www.bit.ly/railsbridge-install
-* http://curriculum.railsbridge.com
+* [Install Rails](http://www.bit.ly/railsbridge-install)
+* [Learn Rails](http://curriculum.railsbridge.com)
+* [Learn about Test Driven Development](http://testfirst.org)
 
-[Useful Commands](https://github.com/ultrasaurus/bridgetroll/wiki/Useful-Commands) 
+[Useful Commands](Useful-Commands) 
 
 
 
