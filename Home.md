@@ -3,7 +3,7 @@
 Anyone is welcome to contribute to the app, please read:
 
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
-* [Contributor Guidelines](Contributor-Guidelines).
+* [Contributor Guidelines](wiki/Contributor-Guidelines).
 
 ## Need help?
 
