@@ -1,10 +1,14 @@
 # Welcome to the Bridge Troll wiki!
 
-Anyone is welcome to contribute to the app, please check the README for instructions on how to get started.
+Anyone is welcome to contribute to the app, please check the README for instructions on how to get started and check out the [contributor guidelines](Contributor-Guidelines).
+
+General questions about app development for this (and other apps), feel free to join:
+* **RailsBridge Apps Google Group* http://groups.google.com/group/railsbridge-apps
+
 
 The Women Who Code Rails Study group has been helping with the application.  If you are in the San Francisco Bay Area and identify as a woman, you may join the group here and come to the Tuesday study group:
 
-* **Google Group** https://groups.google.com/forum/?hl=en#!forum/wwcode-rails
+* **WWCode Rails Google Group** https://groups.google.com/forum/?hl=en#!forum/wwcode-rails
 * **Women Who Code SF** http://www.meetup.com/Women-Who-Code-SF/
 
 <hr>
@@ -24,7 +28,7 @@ Go to:
 
 [Useful Commands](https://github.com/ultrasaurus/bridgetroll/wiki/Useful-Commands) 
 
-#CodeAndCoffeeSF -> Twitter hashtag, meeting every Thursday morning 7-9am at Celtic Coffee: 142 McAllister St
+
 
 <hr>
 
