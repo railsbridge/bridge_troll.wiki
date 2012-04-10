@@ -32,7 +32,7 @@ Go to:
 * [Install Rails](http://www.bit.ly/railsbridge-install)
 * [Learn Rails](http://curriculum.railsbridge.com)
 * [Learn about Test Driven Development](http://testfirst.org)
-* [Command line help](Useful-Commands) 
+* [Command line help](wiki/Useful-Commands) 
 
 
 
