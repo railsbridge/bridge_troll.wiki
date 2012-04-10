@@ -32,8 +32,7 @@ Go to:
 * [Install Rails](http://www.bit.ly/railsbridge-install)
 * [Learn Rails](http://curriculum.railsbridge.com)
 * [Learn about Test Driven Development](http://testfirst.org)
-
-[Useful Commands](Useful-Commands) 
+* [Command line help](Useful-Commands) 
 
 
 
