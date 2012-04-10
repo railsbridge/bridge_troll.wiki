@@ -10,14 +10,16 @@ Goal:
 **Week3**: rspec with capybara, devise header links
 
 **Week4**: Logged in user has a link to add volunteer skills
+
    * just add boolean columns
    * https://gist.github.com/1617391
    * Nicole will present on how to make a form!!
    * Nina will write some failing tests (so we don't use the answer,
 which is in the gist)
 
-Week5: Volunteers can signup for a specific event
-            Volunteers can RSVP no
+**Week5**: Volunteers can signup for a specific event
+            
+* Volunteers can RSVP no
             ** Presentation: authenticated user, talk about how to get
 currentuser from devise (review of what devise is and how to use it)
 
