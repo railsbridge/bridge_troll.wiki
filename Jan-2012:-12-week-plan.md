@@ -1,19 +1,19 @@
 Goal:
 
-1) Volunteers can register for a workshop and declare their skills
-2) Orgainizers can see who their volunteers are what their skills are
+1. Volunteers can register for a workshop and declare their skills
+1. Organizers can see who their volunteers are what their skills are
 
-Week1: rails new + devise (user model)
+**Week1**: rails new + devise (user model)
 
-Week2: location + event models
+**Week2**: location + event models
 
-Week3: rspec with capybara, devise header links
+**Week3**: rspec with capybara, devise header links
 
-Week4: Logged in user has a link to add volunteer skills
-   just add boolean columns
-   https://gist.github.com/1617391
-   ** Nicole will present on how to make a form!!
-   ** Nina will write some failing tests (so we don't use the answer,
+**Week4**: Logged in user has a link to add volunteer skills
+   * just add boolean columns
+   * https://gist.github.com/1617391
+   * Nicole will present on how to make a form!!
+   * Nina will write some failing tests (so we don't use the answer,
 which is in the gist)
 
 Week5: Volunteers can signup for a specific event
