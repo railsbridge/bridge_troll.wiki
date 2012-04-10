@@ -1,7 +1,9 @@
-Goal:
+# Goal:
 
 1. Volunteers can register for a workshop and declare their skills
 1. Organizers can see who their volunteers are what their skills are
+
+# 12-week plan:
 
 **Week1**: rails new + devise (user model)
 
