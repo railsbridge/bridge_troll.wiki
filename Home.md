@@ -1,6 +1,8 @@
 # Welcome to the Bridge Troll wiki!
 
-Anyone is welcome to contribute to the app, please check the [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started and check out the [contributor guidelines](Contributor-Guidelines).
+Anyone is welcome to contribute to the app, please read:
+* [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
+* [Contributor Guidelines](Contributor-Guidelines).
 
 General questions about app development for this (and other apps), feel free to join:
 * [RailsBridge Apps Google Group](http://groups.google.com/group/railsbridge-apps)
