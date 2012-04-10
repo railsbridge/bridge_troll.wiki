@@ -28,10 +28,12 @@ which is in the gist)
 currentuser from devise (review of what devise is and how to use it)
 
 **Week6**: Anyone can see a list of volunteers for each workshop
+
             * Volunteers are displayed according to their skill
             * activerecord & relationships 
 
 **Week7**: improve workflow / layout
+
            * CSS
 
 # --> Release!  Use it for a workshop
