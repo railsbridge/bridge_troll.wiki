@@ -5,7 +5,6 @@ Anyone is welcome to contribute to the app, please read:
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
 * [12-week plan](wiki/12-week-plan)
-* [4/10 typewith.me link](http://typewith.me/p/WWCODE-RAILS)
 
 ## Need help?
 
@@ -46,3 +45,4 @@ Go to:
 * [February 7, 2012 at Blazing Cloud](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting---February-7,-2012---Ruby-Tuesdays-Study-Group-at-Blazing-Cloud)
 *  [January 31, 2012 : Modcloth Meetup](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting-at-Modcloth---January-31,-2012)
 * [January 17, 2012: re-start the app](App-Dev-1)
+* [4/10 typewith.me link](http://typewith.me/p/WWCODE-RAILS)
