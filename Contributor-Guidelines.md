@@ -10,7 +10,7 @@ OMG! It is so awesome that you are reading this.  We need all sorts of help and 
   * Add a note to the [issue](https://github.com/railsbridge/bridge_troll/issues) you plan to work on -- creating the issue in advance is optional, since github will auto-create an issue for you when you make a pull request
   * Write a test (an RSpec example)
   * Make it pass
-  * Submit a pull request (push to your fork and click the pull request button in the upper-right)
+  * Submit a pull request, if you are fixing an existing issue, include a comment like "this commit fixes #116" to associate the issue to the pull request (push to your fork and click the pull request button in the upper-right)
 
 
 
