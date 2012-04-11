@@ -3,10 +3,11 @@ OMG! It is so awesome that you are reading this.  We need all sorts of help and 
 ## Guidelines
 
 * If you see a problem on the wiki and you know what it should say, please just go ahead and fix it. 
-* If you see a problem in the code (or the running app), create a github issue -- although for spelling and formatting errors, pixel pushing and test coverage, it's fine to just fix it.
+* If you see a problem in the code (or the running app), check the github issue list and comment on the issue if there is one.  If you know how to fix it, go for it! (see below) If you don't know how to fix it, please create a new issue.
 * If you want to help with the code...
   * Fork the repo (click the fork button in the upper-right and you will get a copy of the git repo at github.com/you/bridge_troll which you can clone and work with locally)
-  * Add a note to the [issue](https://github.com/railsbridge/bridge_troll/issues) you plan to work on
+  * `rake spec` : these should pass
+  * Add a note to the [issue](https://github.com/railsbridge/bridge_troll/issues) you plan to work on -- creating the issue in advance is optional, since github will auto-create an issue for you when you make a pull request
   * Write a test (an RSpec example)
   * Make it pass
   * Submit a pull request (push to your fork and click the pull request button in the upper-right)
