@@ -5,6 +5,7 @@ Anyone is welcome to contribute to the app, please read:
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
 * [12-week plan](wiki/12-week-plan)
+* [4/10 typewith.me link](http://typewith.me/p/WWCODE-RAILS)
 
 ## Need help?
 
