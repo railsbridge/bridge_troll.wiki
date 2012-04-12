@@ -46,3 +46,4 @@ Go to:
 *  [January 31, 2012 : Modcloth Meetup](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting-at-Modcloth---January-31,-2012)
 * [January 17, 2012: re-start the app](App-Dev-1)
 * [4/10 typewith.me link](http://typewith.me/p/WWCODE-RAILS)
+* [SimpleCov Code Coverage](https://github.com/railsbridge/bridge_troll/wiki/Simplecov-Code-Coverage)
