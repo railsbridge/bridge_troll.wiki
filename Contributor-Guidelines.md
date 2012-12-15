@@ -1,4 +1,6 @@
-OMG! It is so awesome that you are reading this.  We need all sorts of help and we're still learning how to effectively run an open source project.  If something seems strange, don't assume that things are the way they are because we want it that way, maybe it was the right thing at the time and it isn't anymore, maybe it's not quite done, maybe we made a mistake... consider it an invitation.  
+We are excited that you are here! 
+
+We need all sorts of help and we're still learning how to effectively run an open source project.  If something seems strange, don't assume that things are the way they are because we want it that way, maybe it was the right thing at the time and it isn't anymore, maybe it's not quite done, maybe we made a mistake... consider it an invitation.  
 
 ## Guidelines
 
