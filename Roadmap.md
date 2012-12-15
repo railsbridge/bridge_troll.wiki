@@ -17,7 +17,7 @@ Here's roughly what we want to accomplish.
   * Students can join waitlist if necessary
 * Organizers can email students
 
-## Phase 3: Student registration + class sorting
+## Phase 3: Class sorting
 * Students are prompted to take 10 question survey to determine class placement
   * Every curriculum has 10 questions that have logic attached to them for sorting
   * Organizers choose which curricula will be available
