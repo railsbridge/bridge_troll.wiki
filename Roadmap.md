@@ -1,4 +1,4 @@
-Here's roughly what we want to accomplish
+Here's roughly what we want to accomplish.
 
 ## Phase 1: Volunteer registration     
 * Volunteers can create an account and state their preferences for how they volunteer
