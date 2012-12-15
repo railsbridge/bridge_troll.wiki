@@ -1,4 +1,4 @@
-Here's roughly what we want to accomplish.
+Here's roughly what we want to accomplish. We'll try out each step at a workshop or two and get feedback from the participants about the app.
 
 ## Phase 1: Volunteer registration     
 * Volunteers can create an account
