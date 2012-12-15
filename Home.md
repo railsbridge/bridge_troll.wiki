@@ -4,7 +4,7 @@ Anyone is welcome to contribute to the app, please read:
 
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
-* [Some Kind of Roadmap](Roadmap).
+* [Some Kind of Roadmap](wiki/Roadmap).
 
 ## Need help?
 
