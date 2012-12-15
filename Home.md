@@ -11,18 +11,11 @@ General questions about app development for this (and other apps), feel free to 
 
 * [Bridge Troll Google Group](https://groups.google.com/forum/?fromgroups#!forum/bridge-troll)
 
-<hr>
-
-See [Pages](https://github.com/railsbridge/bridge_troll/wiki/_pages) for a listing of all the pages
-
-<hr>
-
 # Getting Started
 
 Are you a complete newbie? never done Ruby on Rails before?
 
 Go to:
-
 * [Install Rails](http://installfest.railsbridge.org)
 * [Learn Rails](http://curriculum.railsbridge.org)
 * [Learn about Test Driven Development](http://testfirst.org)
