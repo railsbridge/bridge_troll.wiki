@@ -4,19 +4,12 @@ Anyone is welcome to contribute to the app, please read:
 
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
-* [12-week plan](wiki/12-week-plan)
 
 ## Need help?
 
 General questions about app development for this (and other apps), feel free to join:
 
-* [RailsBridge Apps Google Group](http://groups.google.com/group/railsbridge-apps)
-
-
-The Women Who Code Rails Study group has been helping with the application.  If you are in the San Francisco Bay Area and identify as a woman, you may join the group here and come to the Tuesday study group:
-
-* [WWCode Rails Google Group](https://groups.google.com/forum/?hl=en#!forum/wwcode-rails)
-* [Women Who Code SF](http://www.meetup.com/Women-Who-Code-SF/)
+* [Bridge Troll Google Group](https://groups.google.com/forum/?fromgroups#!forum/bridge-troll)
 
 <hr>
 
@@ -30,8 +23,8 @@ Are you a complete newbie? never done Ruby on Rails before?
 
 Go to:
 
-* [Install Rails](http://www.bit.ly/railsbridge-install)
-* [Learn Rails](http://curriculum.railsbridge.com)
+* [Install Rails](http://installfest.railsbridge.org)
+* [Learn Rails](http://curriculum.railsbridge.org)
 * [Learn about Test Driven Development](http://testfirst.org)
 * [Command line help](wiki/Useful-Commands) 
 
