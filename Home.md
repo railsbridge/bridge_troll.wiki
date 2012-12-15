@@ -27,16 +27,3 @@ Go to:
 * [Learn Rails](http://curriculum.railsbridge.org)
 * [Learn about Test Driven Development](http://testfirst.org)
 * [Command line help](wiki/Useful-Commands) 
-
-
-
-<hr>
-
-**Notes about re-writing the app by WWCode Rails group**
-
-* [February 15, 2012 at Kabam minutes](https://github.com/ultrasaurus/bridgetroll/wiki/2-15-2012-(Wed)-at-Kabam-minutes) and [TDD Presentation](https://github.com/ultrasaurus/bridgetroll/wiki/2-15-12-TDD-Presentation-by-George)
-* [February 7, 2012 at Blazing Cloud](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting---February-7,-2012---Ruby-Tuesdays-Study-Group-at-Blazing-Cloud)
-*  [January 31, 2012 : Modcloth Meetup](https://github.com/ultrasaurus/bridgetroll/wiki/Meeting-at-Modcloth---January-31,-2012)
-* [January 17, 2012: re-start the app](App-Dev-1)
-* [4/10 typewith.me link](http://typewith.me/p/WWCODE-RAILS)
-* [SimpleCov Code Coverage](https://github.com/railsbridge/bridge_troll/wiki/Simplecov-Code-Coverage)
