@@ -25,3 +25,4 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
 
 ## Wishlist
 * The application will send RSVP confirmation emails and automatic reminder emails
+* The student / volunteer profile has a Projects section to list their previously created apps.
