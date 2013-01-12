@@ -8,6 +8,7 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
 * Volunteers can RSVP to events
   * When volunteers RSVP, they are prompted to say whether they want to teach/TA and other details.
 * Organizers can email volunteers
+* Organizers can check in volunteers when they arrive
 
 ## Phase 2: Student registration
 * Students can create an account
