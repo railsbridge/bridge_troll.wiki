@@ -1,17 +1,9 @@
 # Bridge Troll
-
-
 [![Build Status](https://secure.travis-ci.org/railsbridge/bridge_troll.png)](http://travis-ci.org/railsbridge/bridge_troll)
 
-
-This is a Rails app that helps RailsBridge workshop organizers plan their events. We also use it as a teaching tool and an open-source community testbed.
-
-
-## Want to help out?
+### Want to work on a feature?
 
 Please join the [google group](https://groups.google.com/forum/?fromgroups#!forum/bridge-troll) and send a quick note introducing yourself.
-
-
 
 #### Overview:
 * Get the repo running locally (via a fork)
