@@ -3,6 +3,7 @@
 Anyone is welcome to contribute to the app, please read:
 
 * [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for instructions on how to get started 
+  * We also have excellent in-depth instructions on [[how to add features]] so you can make sure your pull request is as ready for merging as possible.
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
 * [Some Kind of Roadmap](wiki/Roadmap).
 
