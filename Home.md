@@ -6,6 +6,9 @@ Anyone is welcome to contribute to the app, please read:
 * [Contributor Guidelines](wiki/Contributor-Guidelines).
 * [Some Kind of Roadmap](wiki/Roadmap).
 
+## Other Thigns
+* [[Wishlist of amazing (but someday) features]]
+
 ## Need help?
 
 General questions about app development for this (and other apps), feel free to join:
