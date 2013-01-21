@@ -8,7 +8,7 @@ Anyone is welcome to contribute to the app, please read:
 * [Some Kind of Roadmap](wiki/Roadmap).
 
 ### Other Things
-* [[Wishlist of amazing (but someday) features]]
+* [[Someday Feature Wishlist]]
 
 ## Need help?
 
