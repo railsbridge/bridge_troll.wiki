@@ -5,12 +5,14 @@
 * Students would be aware of post-workshop resources 
   * Online / well-known resources
   * In-person / less-advertised resources from RailsBridge volunteers
-* Teachers would get feedback
+* Teachers would get feedback from students and other volunteers
+* Students would track their learning progress between workshops
+  * App could prompt students to reflect on what they learned, what was hard, etc.
 
 ### Increase Community Communication
 * Students would be able to see a list of the people in their group and be able to get in touch afterwards
 * Profiles that focus on community and teaching
-  * Organizers could see whether people flake out, but public profiles should just show what they *have* done
+  * Organizers could see whether people often flake out, but public profiles should just show what they *have* done
 * Organizers to be able to know each other, and be able to easily see a list of organizers and/or volunteers sorted by how active they have been.
 
 ### Study This Thing
