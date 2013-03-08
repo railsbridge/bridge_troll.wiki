@@ -8,6 +8,9 @@ Welcome to the Bridge Troll wiki! We are very excited that you want to help out.
 * Our [Git guide](http://railsbridge.github.com/bridge_troll/) will help you make a high-quality pull request
 * In-depth instructions on [[how to add features]] with more detail than the Git guide, including working with Tracker.
 
+#### Resources:
+* Visual design assets: https://docs.google.com/folder/d/0B-_cG9D9S4BJUHdYcDhEekM5bkU/edit?usp=sharing
+
 #### FAQ
 **What should I work on?**
 
