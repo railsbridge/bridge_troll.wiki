@@ -4,8 +4,10 @@ If you're new to open source, check out our guide on [[how to add features]].
 * If you see a bug in the code (or the running app), check the [GitHub issues](https://github.com/railsbridge/bridge_troll/issues?state=open) and comment on the issue if there is one.  If you know how to fix it, go for it! If you don't know how to fix it, please create a new issue. We're using GitHub issues for bug tracking and [Pivotal Tracker](https://www.pivotaltracker.com/projects/608983) for new features.
 
 #### Testing
-* Make sure you're writing tests. If you're new to TDD, come to a [hack night](http://www.sfruby.info) and pair with someone who's experienced. Or, ask [the list](https://groups.google.com/forum/?fromgroups#!forum/bridge-troll)! Or, do the [Hartl tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)!
-* We have really good notes that Judy Tuan took from a TDD presentation from back when Women Who Code were building Bridge Troll. [Check them out](2 15 12 TDD Presentation by George).
+* Make sure you're writing tests. If you're new to TDD, come to a [hack night](http://www.sfruby.info) and pair with someone who's experienced. 
+* Or, ask [the list](https://groups.google.com/forum/?fromgroups#!forum/bridge-troll)! 
+* Or, do the [Hartl tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)!
+* We have awesome notes about from back when Women Who Code was building Bridge Troll. [Check them out](2 15 12 TDD Presentation by George). Courtesy the amazing [Judy Tuan](https://twitter.com/judytuna).
 
 #### Before submitting a pull request
 * Tests. Run all the tests again, just to make sure you didn't break anything.
