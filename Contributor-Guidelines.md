@@ -1,4 +1,4 @@
-If you're just getting started, check out our guide on [[how to add features]].
+If you're new to open source, check out our guide on [[how to add features]].
 
 #### Bugs
 * If you see a bug in the code (or the running app), check the [GitHub issues](https://github.com/railsbridge/bridge_troll/issues?state=open) and comment on the issue if there is one.  If you know how to fix it, go for it! If you don't know how to fix it, please create a new issue. We're using GitHub issues for bug tracking and [Pivotal Tracker](https://www.pivotaltracker.com/projects/608983) for new features.
