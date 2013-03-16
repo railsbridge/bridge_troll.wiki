@@ -9,6 +9,6 @@
 
 **Other Things**
 
-* [[Personas]]
+* [[Product Stuff]]
 * [Some Kind of Roadmap](wiki/Roadmap)
 * [[Someday Feature Wishlist]]
