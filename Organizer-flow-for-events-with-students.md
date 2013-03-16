@@ -16,14 +16,15 @@ What's the organizer flow look like when we add students to the mix?
 
 Students are presented with descriptions of the rough experience level of various class levels and asked to put themselves into the right class. 
 
-### Thoughts
-* Limiting to the curricula we currently teach simplifies the app A LOT.
-* Let's experiment with organizer input later, when we have 
+### Other Thoughts
+* Limiting to the curricula we currently teach simplifies the app a ton.
+* It makes sense to experiment with organizer input later, once we've got the standard organizing procedures worked out.
 
-Potential Configurations:
+Normal Configurations:
 * Regular RailsBridge - intro & intermediate curricula
-* Intermediate Rails only
-* Intro Rails only
 * Ruby only
-* Front End 
+* Front End
+
+Other Recent Configurations:
+* Intermediate Rails only 
 
