@@ -1,4 +1,4 @@
-**Relevant Links!**
+**Important Links!**
 
 * [Wiki Home](wiki/home)
 * [Pivotal Tracker](https://www.pivotaltracker.com/projects/608983)
