@@ -7,7 +7,7 @@ What's the organizer flow look like when we add students to the mix?
 * Publishes event
 * Answers student questions that come in by email
 
-### Organizer breaks students and teachers into small groups
+### Organizer assigns students and teachers into small groups
 * Bridge Troll has a class breakdown page that gives organizer:
  * Total numbers of students in each class level 
  * Total numbers of teachers and TAs by assignment (rather than preference)
