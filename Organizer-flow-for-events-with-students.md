@@ -13,7 +13,7 @@ What's the organizer flow look like when we add students to the mix?
  * Total numbers of teachers and TAs by assignment (rather than preference)
  * A table of student names by class level.
 * _Organizer somehow indicates individual sections for class levels with large numbers of students._
-* _Bridge Troll somehow helps the organizer assign teachers & TAs to sections._
+* _Organizer somehow assigns teachers & TAs to sections._
 
 ### Organizer communicates student and teacher small groups to everybody
 * _Somehow._
