@@ -3,7 +3,7 @@ What's the organizer flow look like when we add students to the mix?
 ### Organizer creates event
 * Fills out create event form
  * Specifies which curriculum is being taught out of current RailsBridge curriculum options
- * Eventually we'd like to have some mechanism for organizers to customize this part
+ * _Eventually we'd like to have some mechanism for organizers to customize this part._
 * Publishes event
 * Answers student questions that come in by email
 
@@ -13,9 +13,10 @@ What's the organizer flow look like when we add students to the mix?
  * Total numbers of teachers and TAs by assignment (rather than preference)
  * A table of student names by class level.
 * Organizer further divides class levels with large numbers of students into individual sections.
+* _Bridge Troll somehow helps the organizer assign teachers & TAs to sections._
 
 ### Organizer communicates student and teacher small groups to everybody
-* Somehow 
+* _Somehow._
 
 
 ### Questions
