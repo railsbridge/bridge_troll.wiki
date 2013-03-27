@@ -3,6 +3,7 @@ What's the organizer flow look like when we add students to the mix?
 ### Organizer creates event
 * Fills out create event form
  * Specifies which curriculum is being taught out of current RailsBridge curriculum options
+ * Initial options are Rails and Front End
  * _Eventually we'd like to have some mechanism for organizers to customize this part._
 * Publishes event
 * Answers student questions that come in by email
