@@ -1,3 +1,6 @@
+### Making Organizing Easier
+* Based on prior attendance / no-show data, Bridge Troll provides an attendance forecast for a given event – what percentage of the volunteers and students who are signed up are likely to actually show up.
+
 ### Improving Post-Workshop Experience
 * People would take photos at every workshop and there would be a blog post afterwards.
   * Bridge Troll would help organizers identify who to specifically ask to blog about the workshop
