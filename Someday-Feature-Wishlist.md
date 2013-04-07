@@ -20,3 +20,7 @@
 
 ### Study This Thing
 * Very someday: track people's success over time, understand quantitatively the efficacy of the workshops
+
+### Make Meta-Organizing Easier
+* For a given locale, make it easier for meta-organizers to identify students to ask to volunteer or organizer and volunteers to ask to organize.
+* Remind everyone (organizers + meta-organizers) to be sending thanks to sponsors and volunteers
