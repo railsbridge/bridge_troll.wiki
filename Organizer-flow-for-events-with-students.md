@@ -33,7 +33,6 @@ What's the organizer flow look like when we add students to the mix?
  * change class levels on existing curricula
  * edit descriptions of class levels
  * add their own curriculum
-* How will the software help organizers break large groups of class levels into individual small groups? If there are 16 Advanced Beginners, how will they divide those students?
 
 Students are presented with descriptions of the rough experience level of various class levels and asked to put themselves into the right class. 
 
