@@ -1,6 +1,6 @@
 [[Personas]]
 
-**Workflows for various folks:**
+Workflows:
 * [[Student RSVP Flow]]
 * [[Organizer flow for events with students]]
 
