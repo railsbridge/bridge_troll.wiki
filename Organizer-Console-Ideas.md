@@ -1,0 +1,9 @@
+### What should the organizer console allow organizers to do? 
+
+* Contact the volunteers and students
+* Check people in for each session
+* See RSVP survey responses
+* See if they need childcare
+
+Optional?
+* Store details about the location, like who's doing catering and the venue contact
