@@ -10,5 +10,5 @@
 **Other Things**
 
 * [[Product Stuff]]
-* [Some Kind of Roadmap](wiki/Roadmap)
+* [Some Kind of Roadmap](Roadmap)
 * [[Someday Feature Wishlist]]
