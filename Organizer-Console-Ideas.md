@@ -7,4 +7,4 @@
 * See if they need childcare
 
 Optional?
-* Store details about the location, like who's doing catering and the venue contact
+* Store user-provided details about the location, like who's doing catering and the venue contact
