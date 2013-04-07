@@ -8,17 +8,22 @@ What's the organizer flow look like when we add students to the mix?
 * Publishes event
 * Answers student questions that come in by email
 
-### Organizer assigns students and teachers into small groups
-* Bridge Troll has a class breakdown page that gives organizer:
- * Total numbers of students in each class level 
- * Total numbers of teachers and TAs by assignment (rather than preference)
-* Bridge Troll breaks students into classes by something like this logic:
+### Students and volunteers are checked in
+* Organizer / helpers use Check In pages to mark what students/volunteers are present for the given event
+
+### Bridge Troll assigns students and teachers into small groups
+* After the majority of students & volunteers are checked in, organizer hits "Make Small Groups" button (actual text TBD). 
+* Organizer is presented with pre-sorted sections divided by class level, including student and teacher names and a space for indicating location where that class will be.
+ * Organizer can then tweak sorting by dragging & dropping names into different classes / levels
+ * This page has six columns: one per class level, and one for people who aren't checked in yet, with all the names greyed out
+ * If someone is checked in after the class sorting happened, their name appears at the top of the Not Assigned column (student class level in parentheses), and the organizer can drag and drop them into any section.
+
+
+* Bridge Troll breaks students & volunteer into classes by something like this logic:
  * First, optimize for 6 (or fewer) person classes with at least 2 teachers
  * If a class level only has 2-3 students, assign 1 teacher
  * If there aren't enough teachers, raise class size up to 10 students
  * If there still aren't enough teachers, combine similar class levels 
-* Organizer is presented with pre-sorted sections divided by class level, including student and teacher names and a space for indicating location where that class will be. 
-* Organizer can then tweak sorting by dragging & dropping names into different classes / levels
 
 ### Organizer communicates student and teacher small groups to everybody
 * Drag and drop interface includes a pretty view for projecting!
@@ -43,4 +48,3 @@ Normal Configurations:
 
 Other Recent Configurations:
 * Intermediate Rails only 
-
