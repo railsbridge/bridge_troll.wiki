@@ -10,4 +10,5 @@ After we've got the small group breakdown logic figured out, we want to make mor
 
 ### Questions
 
-* Do we want to persist the data of what section a person was in, and who their teacher was in?
+* Do we want to persist the data of what section a person was in, and who their teacher was in? 
+* How do we want to track that data / how and to whom should it be accessible? This seems to be the beginning of knowing how effective teachers are with data / how many students they retain.
