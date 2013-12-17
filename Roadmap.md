@@ -32,6 +32,8 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
  * number and approx. capacity of conference rooms
  * capacity of open area for presentations / installfest
  * assurance that their public wifi network will be available
+ * space for childcare
+ * bike parking situation
  * contact info for 1 admin/operations person and 1 technical person who will be giving a brief pitch during the installfest or opening presentation
 * Contact information for hosting staff will only be available after the event has been approved
 
