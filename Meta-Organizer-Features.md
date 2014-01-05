@@ -1,4 +1,4 @@
-# Venue Details
+## Venue Details
 
 Organizers and meta-organizers can use Bridge Troll to track various details about the venue, such as:
 
@@ -7,6 +7,6 @@ Organizers and meta-organizers can use Bridge Troll to track various details abo
 * How many conference rooms have whiteboards and/or monitors
 * Bike parking for the building
 
-# Volunteer Pipeline Tools
+## Volunteer Pipeline Tools
 
 * Meta organizers can see students and volunteers who have been active recently for potential recruitment into more fun jobs
