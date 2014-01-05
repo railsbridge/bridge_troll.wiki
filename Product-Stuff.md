@@ -5,5 +5,6 @@ Workflows:
 Features:
 * [[Class Breakdown and Sorting Hat]]
 * [[Organizer Console Ideas]]
+* [[Meta Organizer Features]]
 
 [[Personas]]
