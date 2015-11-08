@@ -14,14 +14,7 @@ Welcome to the Bridge Troll wiki! We are very excited that you want to help out.
 #### FAQ
 **What should I work on?**
 
-Check out the backlog in our [Pivotal Tracker](https://www.pivotaltracker.com/projects/608983) project.
-
-**How do I claim a story in Tracker?**
- 
-1. Make a Tracker account. 
-2. Request Tracker access by clicking the big orange button on the project page.
-3. Start the story by estimating it. 
-4. Click the Start button.
+Check out our issues on GitHub. Issues marked "[Ready for Action](https://github.com/railsbridge/bridge_troll/labels/Ready%20for%20Action)" are waiting for you!
 
 **Who should I ask questions to?**
 
