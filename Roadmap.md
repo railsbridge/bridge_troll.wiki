@@ -1,24 +1,8 @@
-Here's roughly what we want to accomplish. We'll try out each step at a workshop or two and get feedback from the participants about the app.
+Here's roughly what we might want to accomplish in the future. Some of these things are [encapsulated in issues already](https://github.com/railsbridge/bridge_troll/issues).
 
-### Event Approval
-* We can't send out emails to large groups of people until we lock down the event creation process. Spammers are not our friends.
- * Always show organizers their own events, with some indication if they aren't approved yet
- * Create a place where meta-organizers can review event postings for legitimacy & approve them
- * Notify organizer(s) that event is public
- * Send out announcement email to everyone in their chapter
-
-### Organize Workshops by Chapter
-* Each user & location is associated with a chapter
- * Users can have more than one chapter, and get an email every time a new workshop is approved
- * Users can opt out of announcement emails
-
-### Post-Workshop Survey
-* At the end of the last session, a link should go out to all participants soliciting feedback about the workshop they attended. It'll be similar to our [Google Docs survey](https://docs.google.com/spreadsheet/viewform?formkey=dDhDZC04Nmx6UnlGZmd5OUlGYmh0ZkE6MQ#gid=0)
- * It should also include a question about feedback for their teachers specifically
- * The organizer should be able to add a note to the email, so they can include any specific info
- * The email should also include links to our [next steps ideas](http://railsbridge.org/learn/resources)
- * Teachers should be able to choose to see feedback about them aggregated (possibly with some kind of review functionality so that RailsBridge can ensure that the feedback is helpful before it's visible)
- * There should also be a place for students to leave really anonymous feedback (just a web form somewhere available when logged out, but still linked to the specific workshop)
+### Teacher Feedback Survey
+* Teachers should be able to choose to see feedback about them aggregated (possibly with some kind of review functionality so that RailsBridge can ensure that the feedback is helpful before it's visible)
+* There should also be a place for students to leave really anonymous feedback (just a web form somewhere available when logged out, but still linked to the specific workshop)
 
 ### Student Ability Survey
 * Currently, students choose their own level based on class level descriptions (see [this page](http://bridgetroll-staging.herokuapp.com/events/2/levels) for examples for Rails.) Since people chronically underestimate their abilities, we'd like to give them a short survey and then tell them what level we think they should be in.
@@ -41,10 +25,11 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
 * The student / volunteer profile has a Projects section to list their previously created apps.
 * Even more wishlist items on our [[Someday Feature Wishlist]]
 
+---
 
 ## Things that are done. Woo hoo!!!
 
-### Volunteer registration (done)     
+### Volunteer registration  
 * Volunteers can create an account
 * Volunteers can bring Meetup.com attendance history over
 * Organizers can create and edit events
@@ -54,7 +39,7 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
 * Organizers can email volunteers
 * Organizers can check in volunteers when they arrive
 
-### Student registration (done)
+### Student registration
 * Students can create an account
 * Students can bring Meetup.com attendance history over
 * Students can RSVP to workshops
@@ -62,3 +47,19 @@ Here's roughly what we want to accomplish. We'll try out each step at a workshop
   * Students can join waitlist if necessary
 * Organizers can email students
 
+### Event Approval
+* We can't send out emails to large groups of people until we lock down the event creation process. Spammers are not our friends.
+ * Always show organizers their own events, with some indication if they aren't approved yet
+ * Create a place where meta-organizers can review event postings for legitimacy & approve them
+ * Notify organizer(s) that event is public
+ * Send out announcement email to everyone in their chapter
+
+### Organize Workshops by Chapter
+* Each user & location is associated with a chapter
+ * Users can have more than one chapter, and get an email every time a new workshop is approved
+ * Users can opt out of announcement emails
+
+### Post-Workshop Survey
+* At the end of the last session, a link should go out to all participants soliciting feedback about the workshop they attended. It'll be similar to our [Google Docs survey](https://docs.google.com/spreadsheet/viewform?formkey=dDhDZC04Nmx6UnlGZmd5OUlGYmh0ZkE6MQ#gid=0)
+ * It should also include a question about feedback for their teachers specifically
+ * The organizer should be able to add a note to the email, so they can include any specific info
