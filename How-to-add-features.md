@@ -31,6 +31,7 @@ Please join the [google group](https://groups.google.com/forum/?fromgroups#!foru
 
 * To create and migrate the database, run
    * ```rake db:create:all```
+   * ```rake db:test:prepare```
    * ```rake db:migrate```
     See Common Errors if running rake gives errors.
 
