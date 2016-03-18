@@ -2,7 +2,7 @@ Welcome to the Bridge Troll wiki! We are very excited that you want to help out.
 
 #### Required reading for new contributors:
 * The [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for the project.
-* [Contributor Guidelines](wiki/Contributor-Guidelines)
+* [Contributor Guidelines](https://github.com/railsbridge/bridge_troll/blob/master/CONTRIBUTING.md)
 
 #### Highly suggested reading for new contributors:
 * Our [Git guide](http://railsbridge.github.com/bridge_troll/) will help you make a high-quality pull request
