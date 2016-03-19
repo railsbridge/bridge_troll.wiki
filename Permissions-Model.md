@@ -42,7 +42,7 @@ A user who doesn't otherwise have any ability to approve events can be given the
 
 #### Checkiners
 
-An event volunteer can be given 'checkiner' permissions, which allows them to access the list of checked-in attendees and check-in more attendees.
+An event volunteer can be given 'checkiner' permissions, which allows them to access the list of checked-in attendees and check-in more attendees for that specific event.
 
 ## Who can do what?
 
