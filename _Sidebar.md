@@ -10,5 +10,6 @@
 **Other Things**
 
 * [[Product Stuff]]
+* [[Permissions Model]]
 * [Some Kind of Roadmap](Roadmap)
 * [[Someday Feature Wishlist]]
