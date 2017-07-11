@@ -89,7 +89,7 @@ Then, have a look at our [feature backlog](https://www.pivotaltracker.com/projec
 
 ## Setting up for development
 
-You'll need [rvm](http://rvm.beginrescueend.com).  We're using Ruby 1.9.3-p125 and Rails 3.2.11, and there's an `.rvmrc` file which should help make sure you are using the right Ruby version.
+You'll need [rvm](http://rvm.beginrescueend.com).  We're using Ruby 2.3.1 and Rails 5.0.2, and there's an `.rvmrc` file which should help make sure you are using the right Ruby version.
 
 
 ## Running tests
