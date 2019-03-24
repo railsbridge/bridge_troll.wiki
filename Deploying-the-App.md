@@ -22,3 +22,9 @@ to production:
 ```
 git push heroku master
 ```
+
+publish new course descriptions
+```
+heroku run rake populate_courses --remote staging
+```
+
