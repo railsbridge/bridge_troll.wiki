@@ -62,6 +62,19 @@ then you will need to confirm that you really want to reset the database
 ```
 heroku pg:push bridgetroll_development $STAGING_DB_URL --remote staging
 ```
+there are two errors which appear to be harmless
+
+```
+pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of extension plpgsql
+    Command was: COMMENT ON EXTENSION plpgsql IS 'PL/pgSQL procedural language';
+  :
+pg_restore: [archiver (db)] Error from TOC entry 2650; 0 0 COMMENT EXTENSION unaccent 
+pg_restore: [archiver (db)] could not execute query: ERROR:  must be owner of extension unaccent
+    Command was: COMMENT ON EXTENSION unaccent IS 'text search dictionary that removes accents';
+ :
+WARNING: errors ignored on restore: 2
+ ▸    pg_restore errored with 1
+```
 
 
 
