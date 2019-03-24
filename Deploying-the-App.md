@@ -10,3 +10,15 @@ Here's a sample .git/config:
 	url = git@heroku.com:bridgetroll-staging.git
 	fetch = +refs/heads/*:refs/remotes/heroku/*
 ```
+
+then to deploy the app to staging:
+
+```
+git push staging master
+```
+
+to production:
+
+```
+git push heroku master
+```
