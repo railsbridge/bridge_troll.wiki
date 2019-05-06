@@ -1,5 +1,7 @@
 Welcome to the Bridge Troll wiki! We are very excited that you want to help out.
 
+FYI: see https://github.com/railsbridge/bridge_troll/tree/master/doc for docs about the app (we're moving developer and user docs there) There is still a lot of useful info on this wiki.
+
 #### Required reading for new contributors:
 * The [README](https://github.com/railsbridge/bridge_troll/blob/master/README.markdown) for the project.
 * [Contributor Guidelines](https://github.com/railsbridge/bridge_troll/blob/master/CONTRIBUTING.md)
